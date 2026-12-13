@@ -3,7 +3,7 @@
 /// <summary>
 /// 陣列索引取值
 /// </summary>
-internal class Constant
+public class Constant
 {
     /// <summary>
     /// 取得指定索引的元素

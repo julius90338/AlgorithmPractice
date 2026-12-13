@@ -1,4 +1,5 @@
 <Solution>
+  <Project Path="Algorithm.Test/Algorithm.Test.csproj" />
   <Project Path="Algorithms/Algorithms.csproj" />
   <Project Path="LeetCode/LeetCode.csproj" />
 </Solution>
