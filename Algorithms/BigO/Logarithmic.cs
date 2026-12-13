@@ -10,40 +10,16 @@ public class Logarithmic
     /// </summary>
     public int BinarySearch(int[] numbers, int target)
     {
-        if (numbers.Length == 0)
-        {
-            return -1;
-        }
-
-
-        int result;
+        int result = -1;
         int left = 0;
         int right = numbers.Length - 1;
         int mid = right / 2;
 
-        while (true)
+        while (left <= right)
         {
             if (numbers[mid] == target)
             {
                 result = mid;
-                break;
-            }
-
-            if (right - left <= 1)
-            {
-                if (numbers[left] == target)
-                {
-                    result = left;
-                    break;
-                }
-
-                if (numbers[right] == target)
-                {
-                    result = right;
-                    break;
-                }
-
-                result = -1;
                 break;
             }
 
