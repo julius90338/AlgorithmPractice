@@ -9,9 +9,8 @@ internal class Constant
     /// 取得指定索引的元素
     /// 時間複雜度O(1)
     /// </summary>
-    public int GetElement(int[] number, int index)
+    public int GetElement(int[] numbers, int index)
     {
-
-        return 0;
+        return numbers[index];
     }
 }
