@@ -16,6 +16,7 @@ public class LogarithmicTests
     [InlineData(new int[] { }, 10, new int[] { -1 })]
     [InlineData(new int[] { 10, 20, 30, 40 }, 30, new int[] { 2 })]
     [InlineData(new int[] { 10, 20, 20, 40 }, 20, new int[] { 1, 2 })]
+    [InlineData(new int[] { 10, 20, 30 }, 5, new int[] { -1 })]
     public void BinarySearchTest(int[] numbers, int target, int[] expected)
     {
         var logarithmic = new Logarithmic();
