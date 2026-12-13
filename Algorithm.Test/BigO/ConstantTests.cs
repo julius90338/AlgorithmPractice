@@ -1,23 +1,23 @@
 ﻿using Algorithms.BigO;
 
-namespace Algorithm.Test.BigO;
+namespace Algorithms.Test.BigO;
 
 public class ConstantTests
 {
 
     [Theory]
-    [InlineData(new int[] { 10, 20, 30, 40, 50 }, 0)]
-    [InlineData(new int[] { 10, 20, 30, 40, 50 }, 3)]
-    [InlineData(new int[] { 10, 20, 30, 40, 50 }, 4)]
-    [InlineData(new int[] { 100}, 0)]
-    public void GetElementByIndex(int[] numbers, int index)
+    [InlineData(new int[] { 10, 20, 30, 40, 50 }, 0, 10)]
+    [InlineData(new int[] { 10, 20, 30, 40, 50 }, 3, 40)]
+    [InlineData(new int[] { 10, 20, 30, 40, 50 }, 4, 50)]
+    [InlineData(new int[] { 100}, 0, 100)]
+    public void GetElementByIndex(int[] numbers, int index, int expected)
     {
         var constant = new Constant();
 
 
         var result = constant.GetElement(numbers, index);
 
-        Assert.Equal(numbers[index], result);
+        Assert.Equal(expected, result);
     }
 
     [Theory]
