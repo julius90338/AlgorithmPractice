@@ -25,38 +25,40 @@ public class Logarithmic
         {
             if (numbers[mid] == target)
             {
-                result = mid; 
-                break;
-            }
-
-            if (numbers[left] == target)
-            {
-                result = left;
-                break;
-            }
-
-            if (numbers[right] == target)
-            {
-                result = right;
+                result = mid;
                 break;
             }
 
             if (right - left <= 1)
             {
+                if (numbers[left] == target)
+                {
+                    result = left;
+                    break;
+                }
+
+                if (numbers[right] == target)
+                {
+                    result = right;
+                    break;
+                }
+
                 result = -1;
                 break;
             }
 
             if (numbers[mid] < target)
             {
-                left = mid;
-                mid = (right + left) / 2;
+                left = mid + 1;
+                mid = left + (right - left) / 2;
+                continue;
             }
 
             if (numbers[mid] > target)
             {
-                right = mid;
-                mid = (right + left) / 2;
+                right = mid - 1;
+                mid = left + (right - left) / 2;
+                continue;
             }
         }
 
