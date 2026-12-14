@@ -22,10 +22,10 @@ public class LinearTests
     }
 
     [Fact]
-    public void GetMaxTest_EmptyArray_ThrowsIndexOutOfRangeException()
+    public void GetMaxTest_EmptyArray_ThrowsArgumentException()
     {
         var linear = new Linear();
-        Assert.Throws<IndexOutOfRangeException>(() => linear.GetMax(Array.Empty<int>()));
+        Assert.Throws<ArgumentException>(() => linear.GetMax(Array.Empty<int>()));
     }
 
 }

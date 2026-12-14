@@ -11,7 +11,7 @@ public class Linear
     {
         if (numbers == null || numbers.Length == 0)
         {
-            throw new IndexOutOfRangeException("Array is empty or null");
+            throw new ArgumentException("Array is empty or null", nameof(numbers));
         }
 
         int max = numbers[0];
