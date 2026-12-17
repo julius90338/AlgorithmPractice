@@ -18,9 +18,22 @@ public class LinearithmicTests
     {
         var linearithmic = new Algorithms.BigO.Linearithmic();
         int[] result = linearithmic.Merge(left, right);
-        if (!result.SequenceEqual(expected))
-        {
-            throw new Exception("Merge test failed.");
-        }
+
+        Assert.Equal(expected, result);
+    }
+
+
+    [Fact]
+    public void MergeDoesNotModifyInputTest()
+    {
+        var linearithmic = new Algorithms.BigO.Linearithmic();
+
+        int[] left = { 1, 3, 5 };
+        int[] right = { 2, 4, 6 };
+
+        linearithmic.Merge(left, right);
+
+        Assert.Equal([1, 3, 5], left);
+        Assert.Equal([2, 4, 6], right);
     }
 }
